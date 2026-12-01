@@ -1,0 +1,393 @@
+VERSION = 1,
+
+option MongooseChat.SayRange
+{
+    type = integer,
+    min = 1,
+    max = 100,
+    default = 15,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_SayRange,
+}
+
+option MongooseChat.WhisperRange
+{
+    type = integer,
+    min = 1,
+    max = 50,
+    default = 2,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_WhisperRange,
+}
+
+option MongooseChat.LowRange
+{
+    type = integer,
+    min = 1,
+    max = 50,
+    default = 6,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_LowRange,
+}
+
+option MongooseChat.YellRange
+{
+    type = integer,
+    min = 10,
+    max = 250,
+    default = 60,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_YellRange,
+}
+
+option MongooseChat.MaxMessageLength
+{
+    type = integer,
+    min = 250,
+    max = 2000,
+    default = 500,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_MaxMessageLength,
+}
+
+option MongooseChat.OOCEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_OOCEnabled,
+}
+
+option MongooseChat.ALLEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_ALLEnabled,
+}
+
+option MongooseChat.AnonymityEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_AnonymityEnabled,
+}
+
+option MongooseChat.BoredomReductionEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_BoredomReductionEnabled,
+}
+
+option MongooseChat.BoredomReductionAmount
+{
+    type = integer,
+    min = 0,
+    max = 100,
+    default = 100,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_BoredomReductionAmount,
+}
+
+option MongooseChat.ZombieAttractionEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Chat,
+    translation = MongooseChat_ZombieAttractionEnabled,
+}
+
+option MongooseChat.BubblesEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Bubbles,
+    translation = MongooseChat_BubblesEnabled,
+}
+
+option MongooseChat.BubbleDuration
+{
+    type = integer,
+    min = 1,
+    max = 30,
+    default = 5,
+    page = MongooseChat_Bubbles,
+    translation = MongooseChat_BubbleDuration,
+}
+
+option MongooseChat.BubbleAvatarMode
+{
+    type = enum,
+    numValues = 2,
+    default = 1,
+    page = MongooseChat_Bubbles,
+    translation = MongooseChat_BubbleAvatarMode,
+}
+
+option MongooseChat.TypingIndicatorsEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Bubbles,
+    translation = MongooseChat_TypingIndicatorsEnabled,
+}
+
+option MongooseChat.NameplatesEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Nameplates,
+    translation = MongooseChat_NameplatesEnabled,
+}
+
+option MongooseChat.NameplateVisibility
+{
+    type = enum,
+    numValues = 2,
+    default = 2,
+    page = MongooseChat_Nameplates,
+    translation = MongooseChat_NameplateVisibility,
+}
+
+option MongooseChat.NameplateCrouchRange
+{
+    type = integer,
+    min = 0,
+    max = 15,
+    default = 3,
+    page = MongooseChat_Nameplates,
+    translation = MongooseChat_NameplateCrouchRange,
+}
+
+option MongooseChat.HideOwnNameplate
+{
+    type = boolean,
+    default = false,
+    page = MongooseChat_Nameplates,
+    translation = MongooseChat_HideOwnNameplate,
+}
+
+option MongooseChat.LanguagesEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Language,
+    translation = MongooseChat_LanguagesEnabled,
+}
+
+option MongooseChat.AcquisitionSpeed
+{
+    type = enum,
+    numValues = 3,
+    default = 2,
+    page = MongooseChat_Language,
+    translation = MongooseChat_AcquisitionSpeed,
+}
+
+option MongooseChat.AddressedDistance
+{
+    type = integer,
+    min = 1,
+    max = 30,
+    default = 6,
+    page = MongooseChat_Language,
+    translation = MongooseChat_AddressedDistance,
+}
+
+option MongooseChat.LanguagesDeathReset
+{
+    type = enum,
+    numValues = 3,
+    default = 1,
+    page = MongooseChat_Language,
+    translation = MongooseChat_LanguagesDeathReset,
+}
+
+option MongooseChat.ASLEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Language,
+    translation = MongooseChat_ASLEnabled,
+}
+
+option MongooseChat.DeafTraitEnforced
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Language,
+    translation = MongooseChat_DeafTraitEnforced,
+}
+
+option MongooseChat.SignGestureEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Signing,
+    translation = MongooseChat_SignGestureEnabled,
+}
+
+option MongooseChat.SignGestureCooldown
+{
+    type = integer,
+    min = 1,
+    max = 30,
+    default = 5,
+    page = MongooseChat_Signing,
+    translation = MongooseChat_SignGestureCooldown,
+}
+
+option MongooseChat.SignGestureDefault
+{
+    type = enum,
+    numValues = 10,
+    default = 1,
+    page = MongooseChat_Signing,
+    translation = MongooseChat_SignGestureDefault,
+}
+
+option MongooseChat.SignGestureYell
+{
+    type = enum,
+    numValues = 10,
+    default = 7,
+    page = MongooseChat_Signing,
+    translation = MongooseChat_SignGestureYell,
+}
+
+option MongooseChat.LoreNotesEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Notes,
+    translation = MongooseChat_LoreNotesEnabled,
+}
+
+option MongooseChat.LoreNoteRange
+{
+    type = integer,
+    min = 2,
+    max = 15,
+    default = 5,
+    page = MongooseChat_Notes,
+    translation = MongooseChat_LoreNoteRange,
+}
+
+option MongooseChat.LoreNoteDeclutter
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Notes,
+    translation = MongooseChat_LoreNoteDeclutter,
+}
+
+option MongooseChat.LoreNoteMaxLength
+{
+    type = integer,
+    min = 40,
+    max = 1000,
+    default = 280,
+    page = MongooseChat_Notes,
+    translation = MongooseChat_LoreNoteMaxLength,
+}
+
+option MongooseChat.ChatWindowEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Features,
+    translation = MongooseChat_ChatWindowEnabled,
+}
+
+option MongooseChat.RadioEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Features,
+    translation = MongooseChat_RadioEnabled,
+}
+
+option MongooseChat.RadioStaticEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Features,
+    translation = MongooseChat_RadioStaticEnabled,
+}
+
+option MongooseChat.BioEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Features,
+    translation = MongooseChat_BioEnabled,
+}
+
+option MongooseChat.BabbleHintsEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Features,
+    translation = MongooseChat_BabbleHintsEnabled,
+}
+
+option MongooseChat.LipreadEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Features,
+    translation = MongooseChat_LipreadEnabled,
+}
+
+option MongooseChat.ServerLoggingEnabled
+{
+    type = boolean,
+    default = false,
+    page = MongooseChat_Server,
+    translation = MongooseChat_ServerLoggingEnabled,
+}
+
+option MongooseChat.PublicStoryFeedEnabled
+{
+    type = boolean,
+    default = false,
+    page = MongooseChat_Server,
+    translation = MongooseChat_PublicStoryFeedEnabled,
+}
+
+option MongooseChat.AnnounceFileEnabled
+{
+    type = boolean,
+    default = false,
+    page = MongooseChat_Server,
+    translation = MongooseChat_AnnounceFileEnabled,
+}
+
+option MongooseChat.EnableConnectionNotifs
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_ConnectionMessages,
+    translation = MongooseChat_EnableConnectionMessages,
+}
+
+option MongooseChat.ConnectionNotifsCheckInterval
+{
+    type = integer,
+    min = 1000,
+    max = 60000,
+    default = 2000,
+    page = MongooseChat_ConnectionMessages,
+    translation = MongooseChat_ConnectionMessageTime,
+}
+
+option MongooseChat.ICEnabled
+{
+    type = boolean,
+    default = true,
+    page = MongooseChat_Features,
+    translation = MongooseChat_ICEnabled,
+}

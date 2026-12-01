@@ -1,0 +1,8 @@
+﻿# build artifacts / editor
+*.zip
+*.rar
+*.7z
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

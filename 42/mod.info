@@ -1,0 +1,8 @@
+﻿name=MiaoServerChat
+id=MiaoServerChat
+modversion=0.11.3.1-rp13
+description=Roleplay proximity chat with private /w and /pm, targeted /t /lowto /meto, and caret colour codes. Fork of MongooseChat (MIT).
+poster=poster.png
+versionMin=42.0
+authors=Kialae, Puddle, MiaoServerChat fork
+url=https://github.com/MongooseChat/MongooseChat
